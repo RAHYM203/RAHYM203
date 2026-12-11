@@ -13,7 +13,7 @@ Computer Science student focused on **data analysis with Python**. I'm learning 
 - Small software projects (desktop and web apps)
 
 ## Looking for
-Internship and junior opportunities in data analysis and software development.
+Data analyst internships and junior roles. I also build web projects (HTML, CSS, JavaScript, Bootstrap).
 
 ## Contact
 - LinkedIn: [Rahym Garayev](https://www.linkedin.com/in/rahym-garayev-9bbb27336)
