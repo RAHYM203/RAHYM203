@@ -16,4 +16,5 @@ Computer Science student focused on **data analysis with Python**. I'm learning 
 Internship and junior opportunities in data analysis and software development.
 
 ## Contact
-Open to messages through GitHub.
+- LinkedIn: [Rahym Garayev](https://www.linkedin.com/in/rahym-garayev-9bbb27336)
+- Website: [rahymgarayev.com](https://rahymgarayev.com)
